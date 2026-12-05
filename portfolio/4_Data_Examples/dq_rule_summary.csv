@@ -1,0 +1,23 @@
+rule_id,source_table,description,action,rows_affected
+R01,pizza_types,Windows-1252 curly quote replaced with apostrophe,Decoded and standardised,1
+R02,pizza_types,Ingredient text split into one row per ingredient,Bridge rows created,181
+R03,pizza_types,"Implicit ingredient added (26 mozzarella, 24 tomato sauce)",Added as is_implicit = 1,50
+R04,pizza_types,Ingredient spelling variant merged,Renamed to standard name,6
+R05,pizza_types,Ingredient with no group in config,Grouped as Other,0
+R06,orders,Order date or time unreadable or outside 2015,Rejected,0
+R06,orders,Order date and time converted from text,Parsed,21350
+R07,orders,Day part derived from order hour,Calculated,21350
+R08,orders,Order placed before 11:00 opening hour,"Flagged, kept",9
+R09,orders,Order of 10+ pizzas,"Flagged as bulk, kept",341
+R10,pizzas,Size code decoded to label,Mapped with sort order,96
+R11,pizzas,"Price missing, non numeric or not above zero",Price set to NULL,0
+R11,order_details,"Quantity missing, not whole or below 1",Rejected,0
+R12,order_details,Order line whose order_id is not in orders,Kept on Unknown date,0
+R12,order_details,Order line whose pizza_id is not on the menu,Kept on Unknown pizza,0
+R12,orders,Order with no order lines,"Kept, zero revenue",0
+R13,order_details,Duplicate order_details_id,Rejected,0
+R13,order_details,Same pizza on two lines of one order,Merged into one line,0
+R14,order_details,Line revenue derived as quantity x menu price,Calculated,48620
+R15,us_holidays,Several holiday rows share one date,Merged to one row per date,2
+R15,us_holidays,State-only observance (not nationwide),"Kept as note, is_public_holiday = 0",3
+R16,orders,Calendar day with no orders,is_trading_day = 0,7

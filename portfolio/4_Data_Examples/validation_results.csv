@@ -1,0 +1,26 @@
+check_name,expected,actual,status
+Orders: source rows - R06 rejects = fact_order rows,21350,21350,PASS
+Order lines: source rows - rejects = fact_order_line rows,48620,48620,PASS
+Pizzas sold: source quantity = warehouse quantity,49574,49574,PASS
+Revenue: source quantity x price = warehouse line revenue,817860.05,817860.05,PASS
+Menu: source pizzas + Unknown member = dim_pizza rows,97,97,PASS
+Menu: source pizza types = distinct types in dim_pizza,32,32,PASS
+Calendar: 365 days + Unknown member,366,366,PASS
+"Clock: 1,440 minutes + Unknown member",1441,1441,PASS
+Non-trading days in dim_date equal R16 count,7,7,PASS
+Public holidays in dim_date equal nationwide holiday dates,10,10,PASS
+Out of hours orders equal R08 count,9,9,PASS
+No order on a non-trading day,0,0,PASS
+No lines on Unknown date or time,0,0,PASS
+No lines on Unknown pizza,0,0,PASS
+Foreign key check returns no violations,0,0,PASS
+Every line belongs to an order in fact_order,0,0,PASS
+Order revenue = sum of its line revenue,0,0,PASS
+Order pizza count = sum of line quantity,0,0,PASS
+Line revenue = quantity x unit price,0,0,PASS
+Unit price equals the menu price of the pizza,0,0,PASS
+Quantity and price are positive,0,0,PASS
+Bridge weights add to 1 for every pizza,0,0,PASS
+Every pizza has mozzarella and one sauce (R03),0,0,PASS
+Every ingredient has a group (no Other),0,0,PASS
+No ingredient name carries a curly quote (R01),0,0,PASS
