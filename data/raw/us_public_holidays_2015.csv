@@ -1,0 +1,17 @@
+date,localName,name,countryCode,global,counties,types
+2015-01-01,New Year's Day,New Year's Day,US,True,,Public;Bank
+2015-01-19,"Martin Luther King, Jr. Day","Martin Luther King, Jr. Day",US,True,,Public;Bank
+2015-02-12,Lincoln's Birthday,Lincoln's Birthday,US,False,US-CA;US-CT;US-IL;US-IN;US-KY;US-MI;US-NY;US-MO;US-OH,Observance
+2015-02-16,Washington's Birthday,Presidents Day,US,True,,Public;Bank
+2015-04-03,Good Friday,Good Friday,US,False,US-CT;US-DE;US-HI;US-IN;US-KY;US-LA;US-NC;US-ND;US-NJ;US-TN,Public
+2015-04-03,Good Friday,Good Friday,US,False,US-TX,Optional
+2015-05-08,Truman Day,Truman Day,US,False,US-MO,School;Authorities
+2015-05-25,Memorial Day,Memorial Day,US,True,,Public;Bank
+2015-07-03,Independence Day,Independence Day,US,True,,Public;Bank
+2015-09-07,Labor Day,Labour Day,US,True,,Public;Bank
+2015-10-12,Columbus Day,Columbus Day,US,False,US-AL;US-AZ;US-CO;US-CT;US-GA;US-ID;US-IL;US-IN;US-IA;US-KS;US-KY;US-LA;US-ME;US-MD;US-MA;US-MS;US-MO;US-MT;US-NE;US-NH;US-NJ;US-NM;US-NY;US-NC;US-OH;US-OK;US-PA;US-RI;US-SC;US-TN;US-UT;US-VA;US-WV,Public
+2015-10-12,Columbus Day,Columbus Day,US,True,,Bank
+2015-10-12,Indigenous Peoples' Day,Indigenous Peoples' Day,US,False,US-AK;US-HI;US-SD,Public
+2015-11-11,Veterans Day,Veterans Day,US,True,,Public;Bank
+2015-11-26,Thanksgiving Day,Thanksgiving Day,US,True,,Public;Bank
+2015-12-25,Christmas Day,Christmas Day,US,True,,Public;Bank
